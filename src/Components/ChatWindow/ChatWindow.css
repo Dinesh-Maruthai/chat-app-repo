@@ -1,0 +1,11 @@
+.chat-window {
+  width: 75%;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header-container {
+  padding: 10px;
+  background: #ededed;
+  border-bottom: 1px solid #ccc;
+}

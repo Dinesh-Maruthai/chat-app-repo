@@ -1,0 +1,22 @@
+.message-list-container {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.message {
+  max-width: max-content;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 8px;
+}
+
+.message.me {
+  background: #dcf8c6;
+  justify-self: end;
+}
+
+.message.other {
+  background: #e5a4a4;
+  align-self: flex-start;
+}
